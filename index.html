@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Happy Birthday</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Cake display -->
+      <div class="cake-display" id="cakeDisplay">
+        <img
+          id="cakeImage"
+          src="cake.png"
+          alt="Birthday Cake"
+          class="cake-image"
+        />
+        <p class="tap-hint">Tap the cake 🎉</p>
+      </div>
+
+      <!-- Overlay (behind card) -->
+      <div id="cardOverlay" class="card-overlay"></div>
+
+      <!-- Birthday Card -->
+      <div
+        id="messageCard"
+        class="message-card"
+        role="dialog"
+        aria-hidden="true"
+      >
+        <button id="closeBtn" class="close-btn" aria-label="close">✕</button>
+        <div class="card-inner">
+          <h1 class="card-title">Happy Birthday! 🎂</h1>
+          <div class="card-message" id="cardMessage"></div>
+        </div>
+        <div id="confettiArea" class="confetti-area"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
